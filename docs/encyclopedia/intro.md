@@ -50,3 +50,9 @@ Use this minimal structure for each new page:
 3. Timeline placement
 4. Relationships and cross-links
 5. Sources or production notes
+
+For production-grade entries used by story and image generation, follow:
+
+- `docs/manifesto/encyclopedia-entry-structure-and-visual-continuity.md`
+
+In particular, maintain a `Reference Profile` section so entities remain consistent across sessions (for example: stable character face identity across images, with controlled age/style variation).

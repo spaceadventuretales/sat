@@ -18,6 +18,7 @@ When creating or editing docs, prioritize canon consistency:
 - Cross-link related pages (characters, worlds, factions, events, technology).
 - Prefer short, structured sections over long unstructured prose.
 - Preserve naming conventions once established.
+- After generating a new story draft, run a canon sync pass and add newly introduced canon-worthy elements to the relevant encyclopedia pages.
 - For story drafting guidance, consult `docs/manifesto/` and `.agents/skills/tales-of-space-adventures-storytelling/SKILL.md`.
 
 ## Encyclopedia taxonomy
@@ -43,6 +44,8 @@ Use these top-level doc areas:
 - For articles and stories, follow `docs/manifesto/natural-human-prose-guide.md`.
 - Prefer plain, specific English over ornate stock phrasing and repeated AI construction patterns.
 - Run the guide's revision pass before presenting substantial prose.
+- For high-quality story generation requests, start from `.github/prompts/tales-of-space-adventures-story-request-template.md`.
+- For concept-art scene images, use `.github/prompts/tales-of-space-adventures-scene-illustration-prompt-builder.prompt.md` to produce canon-consistent prompts for image generation.
 - Distinguish canon facts from draft ideas.
 - Add practical templates when introducing a new section.
 - Avoid placeholder or generic Docusaurus tutorial content.

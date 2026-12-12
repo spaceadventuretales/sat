@@ -28,6 +28,7 @@ Start with these core canon references:
 - `docs/encyclopedia/intro.md`
 - `docs/encyclopedia/history/timeline.md`
 - `docs/encyclopedia/tales-and-movies/overview.md`
+- `docs/manifesto/encyclopedia-entry-structure-and-visual-continuity.md`
 
 ## Required SAT story DNA
 
@@ -66,7 +67,10 @@ The prompt system currently supports these outputs:
 | Style lab prompt | You want to choose a style lens, author-like influence, or movement-inspired tone without imitation | `.github/prompts/tales-of-space-adventures-style-lab.prompt.md` |
 | Humor and banter prompt | You want cleaner comic energy, charm, wit, or relief without weakening stakes | `.github/prompts/tales-of-space-adventures-humor-and-banter.prompt.md` |
 | Social controversy prompt | You want to inject moral conflict, divisive ideas, and discussion-worthy pressure into a tale | `.github/prompts/tales-of-space-adventures-social-controversy.prompt.md` |
+| Scene illustration prompt builder | You want a ChatGPT-ready concept-art prompt for one story scene, with canon-consistent continuity anchors | `.github/prompts/tales-of-space-adventures-scene-illustration-prompt-builder.prompt.md` |
 | Story critique prompt | You want a professional-quality review report with red flags, strengths, and a follow-up revision prompt | `.github/prompts/tales-of-space-adventures-story-critique.prompt.md` |
+| Encyclopedia sync prompt | You want a post-draft continuity audit plus concrete encyclopedia updates for new canon-worthy elements | `.github/prompts/tales-of-space-adventures-encyclopedia-sync.prompt.md` |
+| Story request template (non-public) | You want a structured brief before generation, with single-choice output type and canon-bound story inputs | `.github/prompts/tales-of-space-adventures-story-request-template.md` |
 
 ## Literature pattern matrix
 
@@ -242,6 +246,7 @@ The review should always capture:
 8. Draft.
 9. Revise for pace, canon fit, reversals, humor control, controversy balance, and ending payoff.
 10. Run the critique prompt and use its report for the next revision pass.
+11. Run `.github/prompts/tales-of-space-adventures-encyclopedia-sync.prompt.md`: check continuity conflicts and update relevant encyclopedia pages with new canon elements introduced by the story.
 
 ## Practical starting commands
 

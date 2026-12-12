@@ -10,6 +10,8 @@ slug: /technologies/defense/defensive-fields-and-shield-systems
 
 When energy engineering and gravity control mature, defense stops being only a matter of thick metal. Civilizations develop active defensive fields that can intercept danger before it physically strikes the protected structure.
 
+![Defensive Fields And Shield Systems](https://img.sat.place/encyclopedia/technologies/defense/alien-base-under-siege.webp)
+
 ## What Shields Do
 
 Advanced shield systems can:
