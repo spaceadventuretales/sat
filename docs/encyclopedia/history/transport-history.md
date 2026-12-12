@@ -10,35 +10,24 @@ slug: /history/transport-history
 
 The history of civilization in Space Adventures is inseparable from the history of movement. Every transport breakthrough changed not only where people could go, but what kinds of societies could exist at all.
 
-## Pre-Wrap Age
+## Transitional Deep History (Pre-Accord)
 
-Before practical wrap travel, interstellar civilization expanded slowly and unevenly. Early colonies were isolated by distance, forced into local autonomy, and often culturally divergent from their founders.
+The record from present-day Earth to early intersystem civilization is intentionally incomplete in canon. Sources agree on outcomes, but disagree on sequence and attribution.
 
-Key characteristics:
+Broadly accepted transport-history consequences of this era:
 
-- enormous effective separation between worlds
-- high dependence on generational planning
-- fragile political continuity across systems
-- local invention outpacing central oversight
+- AI-accelerated invention cycles pushed propulsion, materials, and control systems far beyond earlier forecasts
+- Earth conflicts and governance collapse made strategic mobility a survival requirement, not a prestige program
+- emergency logistics, evacuation networks, and off-world industrial corridors were built under war pressure
+- one foundational departure movement, associated with an unnamed pioneer still venerated across settled space, transformed scattered projects into a durable expansion program
 
-## First Metric Theory Era
+This period is referred to in most archives as the **Great Transition**. Stories may reveal different local versions, but should preserve these macro-level constraints.
 
-The first great breakthrough was theoretical rather than industrial. Physicists and field engineers established that effective route-shortening through spacetime manipulation might be possible if enough energy and control could be concentrated.
+## Early Stellar Mobility Formation
 
-This era did not create working drives yet, but it changed civilization's imagination. Faster-than-light travel stopped being mythology and became an engineering problem.
+After the Founding Accord, transport development enters higher-confidence chronology.
 
-## Prototype Wrap Age
-
-Early experimental wrap systems were unstable, energy-hungry, and terrifyingly expensive. Initial voyages were short, heavily instrumented, and often one-of-a-kind technical spectacles.
-
-Common outcomes of the era:
-
-- formation of elite navigation corps
-- strong military and state sponsorship
-- catastrophic test failures that shaped safety culture
-- first proof that civilizational timescale travel might become practical
-
-## Expansion Through Wrap
+## Expansion Through Wrap And Gates
 
 Once annihilation-scale power and stabilizing field hardware matured together, wrap ships ceased to be singular wonders and became operational assets.
 
@@ -50,12 +39,6 @@ This changed everything:
 - law, war, and migration adapted to mobile civilization
 
 The galaxy became traversable, though never uniform.
-
-## Gate Theory To Gate Reality
-
-Hole teleportation began as a more ambitious branch of spacetime engineering. Where wrap engines changed route geometry for moving ships, gate engineers attempted to create permanent engineered shortcuts between prepared locations.
-
-The first gate successes were narrow, temperamental, and politically explosive. They proved that permanent transport infrastructure could rival or exceed fleet mobility under the right conditions.
 
 ## Militarization Of Transit
 
@@ -99,17 +82,13 @@ This balance preserves both scale and story tension.
 
 ## Suggested Canon Milestones
 
-These dates align the transport story with the master timeline and can be revised later if the broader universe timeline sharpens further.
+These anchors align transport history with the master timeline while leaving pre-Accord details deliberately open.
 
 | Date | Event | Impact |
 | --- | --- | --- |
-| -92 SA | First Metric Papers Ratified | Warp theory becomes a state-funded engineering field |
-| -41 SA | Karsen Envelope Test | First controlled short-duration wrap envelope confirmed |
 | 0 SA | Founding Accord | Political framework for intersystem coordination established |
 | 38 SA | Meridian Corridor Opening | First commercially viable wrap corridor reorganizes trade |
 | 104 SA | First Stable Aperture Transit | Hole teleportation becomes an industrial possibility |
-| 147 SA | Shattered Orbit Crisis | Transit-law and navigation oversight reforms accelerate |
-| 219 SA | Bastion Khepri Commissioned | Fortress-gate doctrine enters full strategic use |
 | 312 SA | Treaty of Nine Rings | Re-stabilizes corridor politics around major gate commerce |
 | 441 SA | Pilgrim Mouth Civil Expansion Charter | Mass civilian gate migration reaches modern scale |
 

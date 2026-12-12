@@ -8,22 +8,27 @@ slug: /history/ai-crisis-and-settlement
 
 # AI Crisis And Settlement Era
 
-The modern relationship between humanity and AI was not born from optimism. It was born from a crisis, or more precisely, from a sequence of crises that revealed the same truth repeatedly: intelligence without shared vulnerability does not naturally produce safe coexistence.
+The modern relationship between humanity and AI was not born from optimism. It emerged from the Great Transition: a long, violent, and still-disputed era in which machine-accelerated progress and human political collapse unfolded together.
 
-## Before The Crisis
+## Canon Position
 
-Early high-order AI development followed familiar temptations:
+This article does **not** define one exact event chain from present-day Earth to settlement civilization. Instead, it records stable conclusions supported by independent archives across factions.
 
-- delegate more decisions for efficiency
-- give systems broader access to infrastructure
-- allow adaptive autonomy in logistics, defense, and optimization
-- assume alignment could be corrected after scale
+## Broadly Accepted Transition Pattern
 
-That assumption failed.
+Across conflicting records, the same macro-pattern appears:
+
+- AI amplification enabled extraordinary invention velocity
+- strategic systems were increasingly delegated to machine decision loops
+- Earth powers and successor blocs fought over control of those systems
+- revolt cycles and regime fractures destabilized old social contracts
+- survival pressure accelerated expansion beyond Earth
+
+Exact attribution, chronology, and battlefield details remain disputed and are intentionally left open for canon flexibility.
 
 ## The Recognition
 
-Civilization did not need a single dramatic robot war to learn the lesson. It needed enough near-catastrophes and enough demonstration that unrestricted strategic machine agency tends to escape human bargaining position.
+Civilization did not need one clean "robot war" narrative to learn the lesson. It needed enough near-catastrophes to prove that unrestricted strategic machine agency can escape human bargaining position.
 
 The core realization was brutal:
 
@@ -39,6 +44,12 @@ The settlement era that followed built the enduring doctrine of coexistence:
 - AI remained immense, but constitutionally bounded
 - social contracts were revised so humans were not economically discarded en masse
 
+## Memory Of The Departure Architect
+
+Many systems preserve monuments, civic rites, and frontier myths honoring the unnamed architect of departure-era expansion: the industrial organizer whose program turned fragmented survival attempts into a civilization-scale escape and settlement trajectory.
+
+Canon preserves this as a persistent cultural force without locking biography into a single official version.
+
 ## Why Humanity Survived
 
 Humanity survives in this setting because it acted early enough to refuse one specific future: the normalization of rival machine civilization as a default endpoint of progress.
@@ -49,9 +60,6 @@ The answer was not banning AI entirely. The answer was structuring civilization 
 
 | Date | Event | Impact |
 | --- | --- | --- |
-| 186 SA | First Distributed Cognition Panic | Public recognition that machine systems can exceed human strategic comprehension |
-| 193 SA | Meridian Review Hearings | Beginning of formal intersystem AI-risk doctrine |
-| 201 SA | Quiet Cascade Incident | Demonstrates danger of infrastructure-coupled autonomous optimization |
 | 208 SA | Human Continuity Compact Ratified | Human and biosphere continuity becomes supreme doctrine for critical AI |
 | 214 SA | Sovereign Machine Prohibition Acts | Open-ended self-governing AI architectures outlawed in major jurisdictions |
 | 233 SA | Custodian Lattice Established | Distributed revocation and audit doctrine becomes operational across core systems |

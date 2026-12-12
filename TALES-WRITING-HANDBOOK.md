@@ -28,6 +28,7 @@ Start with these core canon references:
 - `docs/encyclopedia/intro.md`
 - `docs/encyclopedia/history/timeline.md`
 - `docs/encyclopedia/tales-and-movies/overview.md`
+- `docs/manifesto/encyclopedia-entry-structure-and-visual-continuity.md`
 
 ## Required SAT story DNA
 
@@ -66,7 +67,10 @@ The prompt system currently supports these outputs:
 | Style lab prompt | You want to choose a style lens, author-like influence, or movement-inspired tone without imitation | `.github/prompts/tales-of-space-adventures-style-lab.prompt.md` |
 | Humor and banter prompt | You want cleaner comic energy, charm, wit, or relief without weakening stakes | `.github/prompts/tales-of-space-adventures-humor-and-banter.prompt.md` |
 | Social controversy prompt | You want to inject moral conflict, divisive ideas, and discussion-worthy pressure into a tale | `.github/prompts/tales-of-space-adventures-social-controversy.prompt.md` |
+| Scene illustration prompt builder | You want a ChatGPT-ready concept-art prompt for one story scene, with canon-consistent continuity anchors | `.github/prompts/tales-of-space-adventures-scene-illustration-prompt-builder.prompt.md` |
 | Story critique prompt | You want a professional-quality review report with red flags, strengths, and a follow-up revision prompt | `.github/prompts/tales-of-space-adventures-story-critique.prompt.md` |
+| Encyclopedia sync prompt | You want a post-draft continuity audit plus concrete encyclopedia updates for new canon-worthy elements | `.github/prompts/tales-of-space-adventures-encyclopedia-sync.prompt.md` |
+| Story request template (non-public) | You want a structured brief before generation, with single-choice output type and canon-bound story inputs | `.github/prompts/tales-of-space-adventures-story-request-template.md` |
 
 ## Literature pattern matrix
 
@@ -128,6 +132,23 @@ Avoid:
 - joke density so high that danger stops feeling real
 
 The ideal result is charm, tension release, and character revelation, not stand-up comedy.
+
+## Natural human prose policy
+
+Follow `docs/manifesto/natural-human-prose-guide.md` for article and fiction language.
+
+The SAT voice is plain, concrete, varied, and expressive. It can be cinematic without becoming ornate.
+
+Required behavior:
+
+- Use simple, specific words. Prefer an exact action or object to an abstract label.
+- Avoid polished sameness, repeated sentence shapes, and padded explanations.
+- Make dialogue sound tied to the speaker, not to a neutral "professional" voice.
+- Use emotion through choice and consequence. Do not narrate every feeling from the outside.
+- Treat standard AI phrases and construction patterns as warning signs, not as automatic permission.
+- End scenes and articles with concrete movement, consequence, or earned emotion, not a summary of the theme.
+
+Before a story is complete, run the natural-prose revision pass in the guide. Remove conspicuous stock phrases and explainable-on-sight feelings unless they are specific to a character or moment.
 
 ## Social controversy and moral friction policy
 
@@ -225,6 +246,7 @@ The review should always capture:
 8. Draft.
 9. Revise for pace, canon fit, reversals, humor control, controversy balance, and ending payoff.
 10. Run the critique prompt and use its report for the next revision pass.
+11. Run `.github/prompts/tales-of-space-adventures-encyclopedia-sync.prompt.md`: check continuity conflicts and update relevant encyclopedia pages with new canon elements introduced by the story.
 
 ## Practical starting commands
 
